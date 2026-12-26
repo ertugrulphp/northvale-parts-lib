@@ -1,1 +1,1 @@
-module.exports = "V1";
+module.exports = "V2";
